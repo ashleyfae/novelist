@@ -134,6 +134,7 @@ Requires PHP 8.0+ and security fixes
 
 = 1.4.1 =
 * Fix: "Show Synopsis" full option in the "Add Book Grid" popup not displaying the full synopsis.
+* Fix: The Extensions page wasn't loading content correctly.
 
 = 1.4.0 - 29 August 2026 =
 * Requires PHP 8.0+
