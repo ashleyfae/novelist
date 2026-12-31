@@ -163,7 +163,7 @@ function novelist_admin_footer_for_thickbox() {
 					break;
 
 				case 'full' :
-					atts += ' full-excerpt="true"';
+					atts += ' full-synopsis="true"';
 					break;
 			}
 
