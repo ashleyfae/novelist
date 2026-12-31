@@ -45,36 +45,36 @@ function novelist_extensions_page() {
  * @return array[] Each extension has a `name`, `description`, and `url`.
  */
 function novelist_get_extensions() {
-	return array(
-		array(
+	return [
+		[
 			'name'        => __( 'Add-On Bundle', 'novelist' ),
 			'description' => __( 'Get multiple add-ons at once for a discounted price.', 'novelist' ),
 			'url'         => 'https://novelistplugin.com/downloads/add-on-bundle/',
-		),
-		array(
+		],
+		[
 			'name'        => __( 'Authors', 'novelist' ),
 			'description' => __( 'Adds support for multiple authors and creates an author directory.', 'novelist' ),
 			'url'         => 'https://novelistplugin.com/downloads/authors/',
-		),
-		array(
+		],
+		[
 			'name'        => __( 'Review Excerpts', 'novelist' ),
 			'description' => __( 'Display excerpts from your favourite reviews.', 'novelist' ),
 			'url'         => 'https://novelistplugin.com/downloads/review-excerpts/',
-		),
-		array(
+		],
+		[
 			'name'        => __( 'ARC Requests', 'novelist' ),
 			'description' => __( 'Accept and manage ARC requests from your readers.', 'novelist' ),
 			'url'         => 'https://novelistplugin.com/downloads/arc-requests/',
-		),
-		array(
+		],
+		[
 			'name'        => __( 'Events Calendar', 'novelist' ),
 			'description' => __( 'Keep track of and display upcoming events.', 'novelist' ),
 			'url'         => 'https://novelistplugin.com/downloads/events-calendar/',
-		),
-		array(
+		],
+		[
 			'name'        => __( '3D Book Covers', 'novelist' ),
 			'description' => __( 'Make your book covers 3-dimensional.', 'novelist' ),
 			'url'         => 'https://novelistplugin.com/downloads/3d-covers/',
-		),
-	);
+		],
+	];
 }
