@@ -132,7 +132,7 @@ Requires PHP 8.0+ and security fixes
 
 == Changelog ==
 
-= 1.4.1 =
+= 1.4.1 - 1 January 2027 =
 * Fix: "Show Synopsis" full option in the "Add Book Grid" popup not displaying the full synopsis.
 * Fix: The Extensions page wasn't loading content correctly.
 
