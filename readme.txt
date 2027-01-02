@@ -132,6 +132,9 @@ Requires PHP 8.0+ and security fixes
 
 == Changelog ==
 
+= 1.5.0 =
+* New: Added a `purchase-links` attribute to the `[novelist-books]` and `[novelist-series-grid]` shortcodes. Set to "true" to display each book's purchase links.
+
 = 1.4.1 - 1 January 2027 =
 * Fix: "Show Synopsis" full option in the "Add Book Grid" popup not displaying the full synopsis.
 * Fix: The Extensions page wasn't loading content correctly.
