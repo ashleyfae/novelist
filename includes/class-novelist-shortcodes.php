@@ -39,45 +39,46 @@ class Novelist_Shortcodes {
 	public function books( $atts, $content = null ) {
 
 		$atts = shortcode_atts( array(
-			'series'         => '',
 			// Comma-separated list of series IDs or names to display results from. Or "none" to only get standalones.
-			'genre'          => '',
+			'series'         => '',
 			// Comma-separated list of genre IDs or names to display results from.
-			'relation'       => 'OR',
+			'genre'          => '',
 			// Relation between taxonomy term queries.
-			'columns'        => 4,
+			'relation'       => 'OR',
 			// Number of columns in each row.
-			'title'          => 'false',
+			'columns'        => 4,
 			// Whether or not to display the title.
-			'series-number'  => 'false',
+			'title'          => 'false',
 			// Whether or not to display the number in the series.
-			'excerpt'        => 'false',
+			'series-number'  => 'false',
 			// Excerpt from the synopsis.
-			'full-content'   => 'false',
+			'excerpt'        => 'false',
 			// Fully formatted book content.
+			'full-content'   => 'false',
+			// Full synopsis.
 			'full-synopsis'  => 'false',
-			// Fully synopsis
-			'purchase-links' => 'false',
 			// Whether or not to display the purchase links.
+			'purchase-links' => 'false',
+			// Whether or not to display the button linking to the single book page.
 			'button'         => 'true',
-			// Button to single book page. Text in here becomes the button text.
-			'covers'         => 'true',
 			// Whether or not to display book cover.
-			'covers-align'   => 'center',
+			'covers'         => 'true',
 			// Cover alignment.
-			'orderby'        => 'menu_order',
+			'covers-align'   => 'center',
 			// How to order the results. Options: `name`, `title`, `random`, `publication`, `date`, `menu_order`, `series_number`
-			'order'          => 'ASC',
+			'orderby'        => 'menu_order',
 			// Order of the results.
-			'pagination'     => 'true',
+			'order'          => 'ASC',
 			// Whether or not to include pagination.
-			'number'         => '12',
+			'pagination'     => 'true',
 			// Number of results per page.
-			'offset'         => 0,
+			'number'         => '12',
 			// Number of books to skip
+			'offset'         => 0,
+			// Comma-separated list of custom content keys, each passed to the `novelist/shortcode/book/layout-display` action.
 			'display'        => '',
-			'ids'            => ''
 			// Specific book IDs
+			'ids'            => ''
 		), $atts, 'novelist-books' );
 
 		if ( ! empty( $atts['ids'] ) ) {
@@ -427,38 +428,38 @@ class Novelist_Shortcodes {
 	public function series_grid( $atts, $content = null ) {
 
 		$atts = shortcode_atts( array(
-			'series-name'    => 'true',
 			// Whether or not to show the name of the series before the grid.
-			'exclude'        => '',
+			'series-name'    => 'true',
 			// Comma-separated list of series IDs or names to exclude.
-			'standalones'    => 'true',
+			'exclude'        => '',
 			// Whether or not to show standalones at the end.
-			'columns'        => 4,
+			'standalones'    => 'true',
 			// Number of columns in each row.
-			'title'          => 'false',
+			'columns'        => 4,
 			// Whether or not to display the title.
-			'series-number'  => 'false',
+			'title'          => 'false',
 			// Whether or not to display the number in the series.
-			'excerpt'        => 'false',
+			'series-number'  => 'false',
 			// Excerpt from the synopsis.
-			'full-content'   => 'false',
+			'excerpt'        => 'false',
 			// Fully formatted book content.
+			'full-content'   => 'false',
+			// Full synopsis.
 			'full-synopsis'  => 'false',
-			// Fully synopsis
-			'purchase-links' => 'false',
 			// Whether or not to display the purchase links.
+			'purchase-links' => 'false',
+			// Whether or not to display the button linking to the single book page.
 			'button'         => 'true',
-			// Button to single book page. Text in here becomes the button text.
-			'covers'         => 'true',
 			// Whether or not to display book cover.
-			'covers-align'   => 'center',
+			'covers'         => 'true',
 			// Cover alignment.
-			'orderby'        => 'series_number',
+			'covers-align'   => 'center',
 			// How to order the results. Options: `name`, `title`, `random`, `publication`, `date`, `menu_order`, `series_number`
-			'order'          => 'ASC',
+			'orderby'        => 'series_number',
 			// Order of the results.
-			'offset'         => 0
+			'order'          => 'ASC',
 			// Number of books to skip
+			'offset'         => 0
 		), $atts, 'novelist-series-grid' );
 
 		// No pagination because WTF.
